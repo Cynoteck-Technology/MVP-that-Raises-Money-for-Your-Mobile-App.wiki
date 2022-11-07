@@ -2,7 +2,7 @@
 
 Nowadays, most businesses have an idea for a product, but developing a product or a service takes money, and not all firms have the funding to start their project. In situations like these, MVPs can be useful since they allow businesses to test their ideas with actual customers while also raising money to support further MVP development. 
 
-25% of apps are deleted after being used just once, according to Statista. The number of competing [Mobile Apps](https://cynoteck.com/mobile-application-development/) increases simultaneously, making the market more and more competitive. 
+**25% of apps are deleted after being used just once, according to Statista. The number of competing [Mobile Apps](https://cynoteck.com/mobile-application-development/) increases simultaneously, making the market more and more competitive. **
 
 A fantastic method to test your business idea without investing a lot of money is to build an MVP. Let's examine the creation of an MVP and its advantages for investors in this blog post. We'll also go through how to get investors to provide money. So, let's get started without further ado! 
 
